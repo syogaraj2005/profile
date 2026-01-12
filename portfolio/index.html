@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Portfolio | Yogaraj S</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" type="image/png" href="my image.jpeg"/>
+</head>
+<body>
+
+  <script>
+  const mobileMenu = document.getElementById("mobile-menu");
+  const navLinks = document.querySelector(".nav-links");
+
+  mobileMenu.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+  <nav class="nav">
+         <h2>Portfolio</h2>
+         
+         <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+         </div>
+         <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li>|</li>
+            <li><a href="#skills">Skills</a></li>
+            <li>|</li>
+            <li><a href="#projects">Projects</a></li>
+            <li>|</li>
+            <li><a href="#contact">Contact</a></li>
+            <li>|</li>
+            <li><a href="#about">About</a></li>
+          </ul>
+      </nav>
+  
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-card card" data-animate>
+      <div class="kicker"><span class="line"></span> College Student <span class="line"></span></div>
+      <h1>Hello, I'm <span class="gradient-name">Yogaraj S</span><br/>Frontend Developer</h1>
+      <p class="lead">I build fast, accessible, and beautiful web experiences using clean HTML & CSS with modern best practices.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
+        <a class="btn" href="#about">About</a>
+      </div>
+    </div>
+
+    <div class="photo-wrap card" data-animate>
+      <img class="photo" src="my image2.jpg" alt="Your Photo" />
+      <div class="badge">Yogaraj S - BE.CSE</div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px,3vw,32px)">Core Skills</h2>
+    <p class="lead" style="margin-top:0">Technologies and languages I work with.</p>
+    <div class="grid skills">
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="java-logo.png" alt="java" width="30px" height="30px"></span>
+        <h3>Object-Oriented Programming</h3>
+        <p class="lead">Building robust applications with clean OOP principles.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="html-5.png" alt="html" width="30px" height="30px"></span>
+        <h3>Frontend</h3>
+        <p class="lead">Clean, accessible markup following modern standards (WCAG, ARIA).</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="css.png" alt="css" width="30px" height="30px"></span>
+        <h3>Animation</h3>
+        <p class="lead">Grid/Flex layouts, animations, and mobile-first design.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="python-language-logotype.png" alt="python" width="30px" height="30px"></span>
+        <h3>Scripting </h3>
+        <p class="lead">Efficient problem solving, data handling, and quick automation scripts.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="letter-c.png" alt="letter-c" width="30px" height="30px"></span>
+        <h3>C program</h3>
+        <p class="lead">C is a fast programming language with efficient memory management.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="java-script.png" alt="data" width="30px" height="30px"></span>
+        <h3>Java Script</h3>
+        <p class="lead">Client-side scripting language used to add dynamic behavior and logic to web pages.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="database (1).png" alt="data" width="30px" height="30px"></span>
+        <h3>Database Management</h3>
+        <p class="lead">Designing and managing relational databases with SQL queries.</p>
+      </div>
+      <div class="card skill" data-animate>
+        <span class="pill"><img src="github.png" alt="data" width="30px" height="30px"></span>
+        <h3>GitHub</h3>
+        <p class="lead">Code hosting platform for version control and collaboration using Git.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px,3vw,32px)">My Projects</h2>
+    <p class="lead" style="margin-top:0">A quick snapshot of recent work.</p>
+    <div class="grid projects">
+      <article class="card project" data-animate>
+        <img src="portfolio1.png" alt="Project 1" />
+        <div class="body">
+          <h4> Portfolio Website</h4>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+       <p class="lead">Built with HTML & CSS, ensuring smooth performance across desktop and mobile devices.</p>
+      <br><a href="https://github.com/syogaraj2005/Portfolio Website"><span class="tag1">GitHub</span></a>
+      </div>
+      </article>
+      <article class="card project" data-animate>
+        <img src="car rental.jpg" alt="Project 2" />
+        <div class="body">
+          <h4>Vehicle Rental Management</h4>
+           <span class="tag">JAVA</span><span class="tag">HTML&CSS</span><span class="tag">MySQL</span>
+          <p class="lead">ntegrated HTML & CSS for an interactive front-end, allowing easy vehicle search, booking, and management.</p>
+          <br><a href="https://github.com/syogaraj2005/vehicle-rental-management"><span class="tag1">GitHub</span></a>
+
+        </div>
+      </article>
+      <article class="card project" data-animate>
+        <img src="145.jpg" alt="Project 3" />
+        <div class="body">
+          <h4>Interview AI bot </h4>
+          <span class="tag">PYTHON</span><span class="tag">AI</span>
+          <p class="lead">Uses Artificial Intelligence algorithms to analyze data and make smart decisions, reducing human errors in automation.</p>
+         <br><a href="https://github.com/syogaraj2005/Interview-AI-bot"><span class="tag1">GitHub</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+   <section id="contact" class="contact-section">
+         <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+               <div class="form-group">
+                  <input type="text" placeholder="" required>
+                  <label>Name</label>
+               </div>
+               <div class="form-group">
+                  <input type="email" placeholder="" required>
+                  <label>Email</label>
+               </div>
+               <div class="form-group">
+                  <textarea placeholder="" required></textarea>
+                  <label>Message</label>
+               </div>
+               <button type="submit" class="submit-btn">
+               <span>Send Message</span>
+               <i class="fas fa-paper-plane"></i>
+               </button> 
+            
+       <div class="about-right">
+
+    <section id="about" class="about-section"><h2>About Me</h2>
+    <p>Hello! I'm <span class="profile-name">Yogaraj S</span> a passionate developer with expertise in web technologies and know Java programming with understanding of OOP concepts too. I love creating efficient, user-friendly applications that solve real-world problems.</p>
+    <p>My journey in tech began with simple HTML pages and has evolved into building complex web applications. I'm constantly learning new technologies to expand my skill set.</p>
+     
+<div class="cards" style="padding:22px" data-animate>
+        <div class="profile-info">
+                  <p><strong><i class="fas fa-graduation-cap"></i> B.E | Computer Science And Engineering</strong></p>
+                  <p><i class="fas fa-map-marker-alt"></i> Tiruppur, Tamilnadu, India</p>
+               </div>
+               </section>
+    <br><footer class="footer">
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/yogaraj-s-26780a349/"aria-label="LinkedIn">
+          <img src="linkedin.png" alt="LinkedIn" width="24" height="24">
+        </a>
+        <a href="https://www.github.com/syogaraj2005" target="_blank" aria-label="GitHub">
+          <img src="github.png" alt="GitHub" width="24" height="24">
+        </a>
+        <a href="mailto:syogaraj2005@gmail.com" aria-label="Email">
+          <img src="email.png" alt="Email" width="24" height="24">
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=100072809212849" target="_blank" aria-label="Facebook">
+          <img src="facebook.png" alt="Facebook" width="24" height="24">
+        </a>
+        <a href="https://www.instagram.com/_mr_cool_dude_10_" target="_blank" aria-label="Instagram">
+          <img src="instagram.png" alt="Instagram" width="24" height="24">
+        </a>
+      </div>
+    </div>
+    
+  </footer>
+  <div class="footer">
+         © 2025 
+         <a href="#home" class="footer-link">
+         <span class="gradient-text">Yogaraj S</span>
+         <i class="fas fa-rocket"></i>
+         </a>
+         All rights reserved.
+      </div>
+</body>
+</html>
